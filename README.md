@@ -20,12 +20,15 @@
 
  ## Technology
  Python
+ <br>
  string handling
 
  ## Learning Outcomes
 
  Basic URL analysis
+ <br>
  Python string operation
+ <br>
  cybersecurity fundamentals
 
  ## screenshots
@@ -35,7 +38,7 @@
 
  ## suspicious url  example
  ![suspicious url](screenshots/url check2.png)
- 
+
 
 
  ## Author
